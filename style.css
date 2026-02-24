@@ -1,0 +1,748 @@
+/* Myriadpro font */
+@import url("font/Myriadpro.css");
+
+/* @import url("https://use.typekit.net/iuo7bmk.css"); */
+
+html{
+    font-size: 62.5% !important;
+}
+:root{
+    --primaryColor: #FF6600;
+    --secendryColor: #F1C43B;
+    --darkSecendryColor: #2F2F2F;
+    --white:#fff;
+    --whiteSecendary:#E3DFDF;
+    
+}
+/* fixed class */
+.w85{
+    margin: auto;
+    width: 85%;
+}
+.w95{
+    margin: auto;
+    width: 95%;
+}
+strong{
+    font-family: MyriadProBold;
+}
+.w90{
+    margin: auto;
+    width: 90%;
+}
+.text18{
+    font-size: 1.8rem;
+}
+.text30{
+    font-size: 3rem;
+}
+.text25{
+    font-size: 2.5rem;
+}
+.text35{
+    font-size: 3.5rem;
+}
+.text45{
+    font-size: 4.5rem;
+    font-family: MyriadProBold;
+}
+.text24{
+    font-size: 2.4rem;
+}
+.text51{
+    font-family: MyriadProBold;
+    font-size: 5.114rem;
+}
+.text58{
+    font-family: MyriadProBold;
+    font-size: 5.8rem;
+}
+.text66{
+    font-family: MyriadProBold;
+    font-size: 6.2rem;
+}
+.text88{
+    font-family: MyriadProBold;
+    font-size: 8.8rem;
+}
+.text100{
+    font-family: MyriadProBold;
+    font-size: 9.5rem;
+}
+.bgwhiteSecendary{
+    background: var(--whiteSecendary);
+}
+.bgprimary{
+    background: var(--primaryColor);
+}
+.textprimary{
+    color: var(--primaryColor);
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'MyriadLight', 'MyriadProBold', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    box-sizing: border-box;
+    background: var(--white);
+    font-size: 1.6rem;
+}
+.wapper{
+    margin: auto;
+    max-width: 108rem;
+    background: var(--whiteSecendary);
+}
+#one{
+    width: 100%;
+    height: 72rem;
+    max-height: 72rem;
+    background: url(../images/HomeBgImage.png);
+    background-repeat: no-repeat;
+    background-size:100% 100%;
+}
+#one .techerimag{
+    max-width: 55.9rem;
+    width: 100%;
+    position: relative;
+    bottom: -10rem;
+    left: 0rem;
+}
+
+
+/* section two */
+#two{
+    
+    background: var(--whiteSecendary);
+    
+}
+#two .box{
+background: var(--secendryColor);
+border-radius: 6rem;
+-webkit-border-radius: 6rem;
+   -moz-border-radius: 6rem;
+   -ms-border-radius: 6rem;
+   -o-border-radius: 6rem;
+}
+.s-container{
+   
+ padding-left: 5rem;
+ padding-right: 5rem;
+ padding-bottom: 3rem;
+
+}
+.s-container form input{
+    width: 90%;
+    margin: auto;
+    background: var(--whiteSecendary);
+}
+.s-container form button{
+    background: var(--primaryColor);
+}
+/* section three */
+#three{
+    background: url(../images/Research-Bg.png);
+    background-size: cover;
+
+}
+#three .description{
+   padding-left: 6.5rem;
+   padding-right: 6.5rem;
+   padding-bottom: 6.5rem;
+}
+/* section four */
+#four .box{
+    max-width: 18.8rem;
+    width: 100%;
+    height: 43rem;
+    background: var(--darkSecendryColor);
+    border-radius: 10rem;
+    -webkit-border-radius: 10rem;
+    -moz-border-radius: 10rem;
+    -ms-border-radius: 10rem;
+    -o-border-radius: 10rem;
+}
+
+#four .row{
+    top: -5rem;
+ position: relative;
+}
+#four{
+    background: var(--primaryColor);
+}
+#four .headbox{
+   width: 9rem;
+   height: 9rem;
+   padding: 1rem;
+}
+#four .headbox img{
+    max-width: 7rem;
+    width: 100%;
+}
+#four .box hr{
+    margin-top: 10rem;
+    height: 0.2rem;
+    opacity: 1;
+    background: var(--white) !important;
+}
+
+/* Educators Speaks */
+.Educators-speaks{
+    width: 90%;
+    margin: auto;
+    margin-top: 2rem;
+    padding-top: 5rem;
+
+}
+.Educators-speaks .speaks{
+    padding: 1.5rem;
+    max-width: 46rem;
+    width: 100%;
+    height: 52rem;
+    border-radius: 5rem;
+    -webkit-border-radius: 5rem;
+    -moz-border-radius: 5rem;
+    -ms-border-radius: 5rem;
+    -o-border-radius: 5rem;
+    background: var(--darkSecendryColor);
+}
+
+.Educators-speaks .speaks .profile-img{
+    width: 10rem;
+    height: 10rem;
+    background: var(--white);
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+.Educators-speaks  .right{
+ background: #909090;
+ z-index: 99;
+}
+/* section five */
+.bgElement5{
+ width: 100%;
+ background: url(../images/bg4.png);
+ background-size: 100% 100%;
+ height: 20rem;
+ position: absolute;
+ top: -20rem;
+}
+#five{
+    padding-bottom: 10rem;
+    background: var(--white);
+}
+#five .videobox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 27.3rem;
+  max-width: 32.3rem;
+  width: 100%;
+ border-radius: 2rem;
+ -webkit-border-radius: 2rem;
+ -moz-border-radius: 2rem;
+ -ms-border-radius: 2rem;
+ -o-border-radius: 2rem;
+ background: var(--darkSecendryColor);
+ margin: auto;
+ margin-top: 1rem;
+}
+#five .videobox .img{
+    max-width: 10rem;
+}
+/* requestCallback form */
+.requestCallback{
+    padding: 6rem 5rem;
+ border-radius: 13.5rem;
+ -webkit-border-radius: 13.5rem;
+ -moz-border-radius: 13.5rem;
+ -ms-border-radius: 13.5rem;
+ -o-border-radius: 13.5rem;
+}
+.requestCallback .title{
+    font-size: 4.1rem;
+    margin-bottom: 3rem;
+    font-family: MyriadProBold;
+
+}
+.requestCallback input{
+    background: var(--white);
+}
+ #six .bgimage{
+    height: 74rem;
+    width: 100%;
+    background: url(../images/studentLearingBg.png);
+    background-size: contains;
+}
+#six .bgimage .img{
+    position: absolute;
+    right: 2rem;
+}
+#six .bgimage .content h2{
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+}
+#six .description{
+ padding-top: 7rem;
+ padding-bottom: 2rem;
+    width: 100%;
+    padding-bottom: 2rem;
+    background: var(--darkSecendryColor);
+}
+#six .description .box{
+   
+    max-width: 65.2rem;
+    width: 100%;
+    padding: 6.6rem;
+    border-radius: 7rem;
+    -webkit-border-radius: 7rem;
+    -moz-border-radius: 7rem;
+    -ms-border-radius: 7rem;
+    -o-border-radius: 7rem;
+}
+#six .description .box p{
+    font-size: 3.33rem;
+}
+/* section seven teacher training courses */
+#seven .title{
+   padding-top: 2rem;
+font-family: MyriadProBold;
+font-size: 7.5rem;
+}
+#seven .crouses .crourse{
+    max-width: 30.8rem;
+    width: 100%;
+    padding: 7rem 3rem;
+    border-radius: 5.3rem;
+    background: var(--darkSecendryColor);
+    -webkit-border-radius: 5.3rem;
+    -moz-border-radius: 5.3rem;
+    -ms-border-radius: 5.3rem;
+    -o-border-radius: 5.3rem;
+}
+#seven .bgOne{
+    background: #EAF5F3;
+}
+#seven  .bgtow{
+    padding-top: 3rem;
+    padding-bottom: 5rem;
+}
+#seven  .bgtow .crouses .crourse{
+    width: 38.3rem;
+}
+#seven  .subtitle{
+    font-size: 3.75rem;
+}
+#seven form .title{
+    font-size: 4.167rem ;
+}
+#seven .subtitle{
+    font-size: 4.96rem ;
+    
+}
+#seven .subtitle span{
+    color: #707070;
+    font-family: MyriadProBold;
+}
+#seven .subtitle strong{
+    font-family: MyriadProBold;
+}
+#seven .footertitle {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+#seven form {
+   background: var(--darkSecendryColor);
+}
+/* section eight */
+#Eight {
+    padding-bottom: 10rem;
+    background: var(--primaryColor);
+}
+#Eight .bgOne{
+    height: 74rem;
+    width: 100%;
+    background: url(../images/bg5.png);
+    background-size: cover;
+}
+#Eight .w85 img{
+    right: 0;
+    max-width: 51.2rem;
+}
+#Eight .w85 .decription{
+    margin-top: 3rem;
+    padding-top: 3rem;
+    padding-bottom: 10rem;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    border-radius: 9.3rem;
+    -webkit-border-radius: 9.3rem;
+    -moz-border-radius: 9.3rem;
+    -ms-border-radius: 9.3rem;
+    -o-border-radius: 9.3rem;
+    background: var(--darkSecendryColor);
+}
+#Eight .w85 .decription p strong{
+
+    font-family: MyriadProBold;
+}
+/* section none */
+#nine {
+    background: var(--white);
+}
+#nine .bgOne{
+    padding-top: 27rem;
+    padding-bottom: 5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    width: 100%;
+    background: url(../images/Rectangle23.png);
+    background-size: cover;
+}
+
+#nine .bgtwo{
+    padding-top: 15rem;
+}
+#nine .bgtwo p{
+    width: 70%;
+   padding-top: 35rem;
+   padding-bottom: 5rem;
+
+}
+#nine .bgthree{
+    padding-top: 13rem;
+    padding-bottom: 15rem;
+    width: 100%;
+    background: url(../images/bg1.png);
+    background-size: cover;
+}
+#nine .bgfour{
+    padding-top: 15rem;
+    padding-bottom: 10rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    width: 100%;
+    background: black;
+}
+#nine .bgfour p{
+    font-size: 2.08rem;
+}
+
+#nine .bgfive .title{
+ padding-top: 10rem;
+ padding-bottom: 5rem;
+ font-family: MyriadProBold;
+}
+#nine .bgfive .videobox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 32.1rem;
+    width: 100%;
+    height: 31rem;
+    border-radius: 4.5rem;
+    background: var(--primaryColor);
+    -webkit-border-radius: 4.5rem;
+    -moz-border-radius: 4.5rem;
+    -ms-border-radius: 4.5rem;
+    -o-border-radius: 4.5rem;
+}
+#nine .bgfive .videobox img{
+    max-width: 15rem;
+}
+/* section ten */
+#ten{
+    background: var(--darkSecendryColor);
+}
+#ten .bgOne{
+    padding-top: 36rem;
+    padding-bottom: 15rem;
+    width: 100%;
+    background: url(../images/bg2.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+#ten  .teacherimage,#ten .bgthree  .teacherimage{
+    position: absolute;
+    top: 30rem;
+}
+#ten h2{
+    margin-top: 30rem;
+    font-size: 7.5rem;
+    
+}
+#ten h2 strong{
+    font-family: MyriadProBold;
+}
+#ten .description{
+   padding: 9rem 3rem;
+   background: black;
+   border-radius: 7.2rem;
+   -webkit-border-radius: 7.2rem;
+   -moz-border-radius: 7.2rem;
+   -ms-border-radius: 7.2rem;
+   -o-border-radius: 7.2rem;
+   position: relative;
+   top: 5rem;
+}
+#ten .bgtow{
+    padding-top: 12rem;
+    padding-bottom: 2rem;
+}
+#ten  .requestCallback{
+    background: var(--darkSecendryColor);
+}
+#ten  .requestCallback  .formtitle{
+    font-size: 4.1rem;
+    font-family: MyriadProBold;
+    margin-bottom: 3rem;
+}
+#ten .bgthree{
+    padding-top: 35rem;
+    padding-bottom: 15rem;
+    width: 100%;
+    background: url(../images/bg3.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+#ten .text66{
+    font-size: 6.6rem;
+}
+#ten .speaksArticel{
+    font-size: 3.3rem;
+    background: var(--primaryColor);
+    padding: 8rem 4rem;
+    border-radius: 9.3rem;
+    -webkit-border-radius: 9.3rem;
+    -moz-border-radius: 9.3rem;
+    -ms-border-radius: 9.3rem;
+    -o-border-radius: 9.3rem;
+}
+/* section eleventh */
+#eleventh{
+    padding-top: 9rem;
+    padding-bottom: 10rem;
+    background: var(--white);
+}
+#eleventh .subtitle{
+    font-size: 3.3rem;
+}
+#eleventh .text66{
+    margin-top: 20rem;
+    margin-bottom: 10rem;
+}
+#eleventh .righttext{
+    font-size: 4.1rem;
+    font-family: MyriadProBold;
+}
+#eleventh .footerdesctiption{
+    font-size: 5rem;
+}
+#eleventh .Gallery img{
+    width: 100%;
+}
+#five .videobox .img{
+    position: absolute;
+}
+#five .videobox:hover .img{
+display: none;
+}
+/* // Medium devices (tablets, 991px and down) */
+@media (max-width: 991.98px){
+    #one .techerimag{
+        max-width: 35.9rem;
+        bottom: -30rem;
+    }
+    .text30 {
+        font-size: 2.6rem;
+      }
+    .text100 {
+        font-size: 7.2rem;
+      }
+      .text35 {
+        font-size: 2.8rem;
+      }
+    #six .description .box{
+        margin-top: 10rem;
+        margin: auto;
+    }
+    #seven .title {
+        font-size: 6.2rem;
+      }
+      #seven .subtitle ,#eleventh .footerdesctiption, .text45 {
+        font-size: 3.6rem;
+      }
+      #nine .bgtwo p {
+        width: 100%;
+        padding-top: 35rem;
+        padding-bottom: 5rem;
+      }
+      #ten h2 {
+        font-size: 6.2rem;
+      }
+      #ten .text66,.text66 {
+        font-size: 4.8rem;
+      }
+      #ten .speaksArticel,#eleventh .subtitle {
+        font-size: 2.4rem;
+        
+      }
+      #eleventh .righttext {
+        font-size: 3.2rem;
+      }
+    
+      #eleventh .text66 {
+        margin-top: 10rem;
+        margin-bottom: 5rem;
+      }
+      #six .description .box p {
+        font-size: 2.4rem;
+      }
+      .text35 {
+        font-size: 2.4rem;
+      }
+      .text25 {
+        font-size: 2rem;
+      }
+    .text51{
+        font-size: 3.6rem;
+    }
+    .text58{
+        font-size: 3.2rem;
+    }
+    .text66{
+        font-size: 3.6rem;
+    }
+    .text88{
+        font-size: 3.8rem;
+    }
+    .text100{
+        font-size: 4.2rem;
+    }
+    #seven .title{
+        font-size: 4.2rem;
+        }
+        #ten h2 {
+            font-size: 4.2rem;
+          }
+          #ten .description {
+            padding: 5rem 2rem;
+        
+          }
+          .text30 {
+            font-size: 2.2rem;
+          }
+          #six  .bgimage .img img,#Eight .w85 img,#ten .teacherimage{
+            max-width: 35rem;
+          }
+          .requestCallback .title,#seven form .title,#ten .requestCallback .formtitle  {
+            font-size: 3.2rem;
+            margin-bottom: 3rem;
+          }
+}
+/* // Medium devices (tablets, 768px and down) */
+@media (max-width: 768px) { 
+   
+    #one{
+        height: 62rem;
+    
+    }
+    #one .techerimag{
+        max-width: 35.9rem;
+        bottom: 0rem;
+    }
+    #one .techerimag{
+        max-width: 35.9rem;
+        width: 100%;
+        margin-top: 30%;
+    }
+    
+          .requestCallback {
+            padding: 6rem 4rem;
+            border-radius: 7.5rem;
+            -webkit-border-radius: 7.5rem;
+            -moz-border-radius: 7.5rem;
+            -ms-border-radius: 7.5rem;
+            -o-border-radius: 7.5rem;
+}
+ }
+/* // Small devices (landscape phones, 576px and down) */ 
+ @media (max-width: 576px) { 
+    .requestCallback {
+        padding: 6rem 3rem;
+        border-radius: 5.5rem;
+        -webkit-border-radius: 5.5rem;
+        -moz-border-radius: 5.5rem;
+        -ms-border-radius: 5.5rem;
+        -o-border-radius: 5.5rem;
+}
+    .requestCallback .title,#seven form .title,#ten .requestCallback .formtitle  {
+        font-size: 2.8rem;
+        margin-bottom: 3rem;
+      }
+      .text24 {
+        font-size: 2rem;
+      }
+    .text35{
+        font-size: 2rem;
+    }
+    .text51,.text45,  #seven .subtitle{
+        font-size: 2.4rem;
+    }
+    .text58{
+        font-size: 3.2rem;
+    }
+    .text66{
+        font-size: 3.6rem;
+    }
+    .text88{
+        font-size: 3.8rem;
+    }
+    .text100{
+        font-size: 4rem;
+    }
+    .text30, #ten .speaksArticel, #eleventh .subtitle {
+        font-size: 1.8rem;
+      }
+    #one{
+        height: 42rem;
+    }
+    #one .techerimag{
+        max-width: 25.9rem;
+
+    } 
+    .s-container{
+        padding-left: 2rem;
+        padding-right: 2rem;
+       }
+       #three .description{
+        padding-left: 2.5rem;
+        padding-right: 2.5rem;
+        padding-bottom: 2.5rem;
+     }
+     
+     #nine .bgOne {
+        padding-top: 35rem;
+        padding-bottom: 5rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+        width: 100%;
+        background: url(../images/Rectangle23.png);
+          background-size: auto;
+        background-size: cover;
+      }
+
+ }
+/* // Small devices (landscape phones, 576px and down) */ 
+@media (max-width: 420px){
+    #six .bgimage .img img, #Eight .w85 img, #ten .teacherimage {
+        max-width: 25rem;
+      }
+    #one .techerimag{
+        max-width: 20rem;
+
+    } 
+}
